@@ -4,7 +4,7 @@
 APILearning::GL4Context::GL4Context(GLADloadfunc interfaceFunction)
 {
     m_ClearColor[0] = .7f;
-    m_ClearColor[1] = .3f;
+    m_ClearColor[1] = .6f;
     m_ClearColor[2] = .9f;
     m_ClearColor[3] = 1.0f;
 

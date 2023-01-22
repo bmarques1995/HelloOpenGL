@@ -14,3 +14,6 @@
 	path = vendor/imgui/imgui
 	url = https://github.com/ocornut/imgui.git
 	branch = docking
+[submodule "vendor/vulkan/vulkan_validation"]
+	path = vendor/vulkan/vulkan_validation
+	url = https://github.com/KhronosGroup/Vulkan-ValidationLayers.git

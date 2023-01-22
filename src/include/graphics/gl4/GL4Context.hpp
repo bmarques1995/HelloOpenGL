@@ -1,5 +1,5 @@
-#ifndef D3D11_CONTEXT_HPP
-#define D3D11_CONTEXT_HPP
+#ifndef GL4_CONTEXT_HPP
+#define GL4_CONTEXT_HPP
 
 #include "interface/GraphicsContext.hpp"
 #include <glad/gl_safe_include.h>
