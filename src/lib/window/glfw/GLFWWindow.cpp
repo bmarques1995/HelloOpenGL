@@ -52,5 +52,5 @@ bool APILearning::GLFWWindow::ShouldClose()
 
 std::any APILearning::GLFWWindow::GetNativeWindow()
 {
-	return glfwGetProcAddress;
+	return m_Window;
 }
